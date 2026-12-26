@@ -3,22 +3,26 @@
   <img src="assets/header-light.svg" width="900" alt="UtoPiaCD" />
 </picture>
 
-[个人博客](https://blog.utopiacd.online) · [星校园](https://gdufe-agent.utopiacd.online)
+我写校园工具，也给 AI 助手做了盏灯。
 
-### 星校园 · GDUFE Campus Agent
+[个人博客](https://blog.utopiacd.online)　·　[体验星校园](https://gdufe-agent.utopiacd.online)　·　[开源项目](#开源项目)
 
-给广财同学做的校园助手。课表、成绩、学业进度，校园问答等.....
+## 星校园
 
-有 Web 和微信小程序。源码私有，欢迎[体验！](https://gdufe-agent.utopiacd.online)
+> 下节课在哪上？毕业还差几学分？
 
-[![预览](assets/xing-campus.png)](https://gdufe-agent.utopiacd.online)
+给广东财经大学同学做的 AI 助手，能查课表、成绩和学业进度，也能回答校园生活问题。
 
-### 还有几个项目
+[打开网页版](https://gdufe-agent.utopiacd.online) · 微信小程序 · 源码未公开
 
-- [校园工具箱](https://github.com/cd233ljx/gdufe-campus-balance) — 水电余额监控、校园网自动登录与低额提醒。
-- [微信桥接OpenAI Dot](https://github.com/cd233ljx/wechat-dot-bridge) — 将个人微信桥接至Dot 
-- [CampusClaw](https://github.com/cd233ljx/CampusClaw-PPT) — 查教务、做规划，把结果记到飞书。
-- [AgentBeacon](https://github.com/cd233ljx/agentbeacon) — 给 AI 编程助手做了一颗状态灯。
+[![星校园网页版与手机端预览，使用模拟数据演示选课建议和今日课表](assets/xing-campus.png)](https://gdufe-agent.utopiacd.online)
+
+## 开源项目
+
+- **[广财校园工具箱](https://github.com/cd233ljx/gdufe-campus-balance)** — 自动登录校园网，宿舍水电余额不足时提醒你。
+- **[广财实用指南](https://github.com/cd233ljx/gdufe-CS-Manual)** — 同学们整理的课程资料、选课经验和通勤攻略。
+- **[WeChat Dot Bridge](https://github.com/cd233ljx/wechat-dot-bridge)** — 在微信里和 OpenAI dot 聊天，接收训练进度和备份通知。
+- **[AgentBeacon](https://github.com/cd233ljx/agentbeacon)** — AI 编程助手的桌面状态灯，等你确认时闪红灯，任务完成后亮绿灯。
 
 ---
 
